@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-163730-99A7-DeBruijnErdosScaledConsecutiveArcRatioIsUnbounded",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d0a0709cac7e56a7d1c0facea4e0e05241ed302eebcf4920627d9d3433ead35f",
+      "source": {
+        "revision": "ae5201711ae046186faefb2f61e9fd2a51c10c1d",
+        "path": "README.md",
+        "sha256": "a495e350aac9c8e45dc8eb851348cebcc5a1acc52230b9fa04e7f9b192387276",
+        "authors": [
+          "N. G. de Bruijn",
+          "Paul Erdős"
+        ],
+        "locator": "Section 1, p. 14 (parallel p. 46), final paragraph, the unboundedness conjecture for the scaled ratio excess.",
+        "prior_credit": "De Bruijn and Erdős conjectured unboundedness in §1 and proved the baseline bound in equation (5.7). Samuel Korsky’s logarithmic lower bound in arXiv:2609.07196v1, Theorem 1.1 and §5, proves the stronger limit and implies unboundedness. David Bevan restates the unboundedness version in arXiv:2607.00775v2, §1."
+      },
+      "reading": {
+        "en": {
+          "statement": "Define the optimal constant by\n\n$$\\mu_r=\\inf_a\\limsup_{n\\to\\infty}\\frac{M_n^{(r)}(a)}{m_n^{(r)}(a)}.$$\n\nThe scaled ratio excess $r(\\mu_r-1)$ is unbounded above over the positive integers. Equivalently, for every real $K$ there exists a positive integer $r$ with $\\mu_r>1+K/r$.",
+          "title": "De Bruijn and Erdős’s conjecture on unboundedness of the scaled consecutive-arc ratio excess",
+          "value": "Record the exact quantifier of the unboundedness conjecture made in the introduction."
+        },
+        "zh": {
+          "statement": "定义最优常数\n\n$$\\mu_r=\\inf_a\\limsup_{n\\to\\infty}\\frac{M_n^{(r)}(a)}{m_n^{(r)}(a)}.$$\n\n比值的加权超额 $r(\\mu_r-1)$ 在正整数上无上界。等价地，对每个实数 $K$，存在一个正整数 $r$ 使 $\\mu_r>1+K/r$。",
+          "title": "德布鲁因–埃尔德什关于圆周连续弧长比值加权超额无界的猜想",
+          "value": "保留引言所提无界性猜想的存在量词。"
+        }
+      }
+    }
+  }
 }
